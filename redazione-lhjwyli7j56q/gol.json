@@ -1,144 +1,233 @@
 {
- "aggiornato": "2026-11-28T16:39:26",
- "data": "2026-11-28",
+ "aggiornato": "2026-11-29T14:15:26",
+ "data": "2026-11-29",
  "partite": {
-  "11.1_TO.1.C": {
+  "12.2_TO.E.B": {
    "annunciati": [
     0,
-    1
+    0
+   ],
+   "girone": "Eccellenza · Girone B",
+   "casa": "Asta 1965",
+   "ospite": "Audax Rufina",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "12.5_TO.P.A": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Promozione · Girone A",
+   "casa": "Jolo Calcio",
+   "ospite": "Luco",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "12.8_TO.P.A": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Promozione · Girone A",
+   "casa": "Pontebuggianese",
+   "ospite": "Fortis Juventus 1909",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "12.2_TO.P.C": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Promozione · Girone C",
+   "casa": "AG Dicomano",
+   "ospite": "Alberoro 1977",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "12.4_TO.P.C": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Promozione · Girone C",
+   "casa": "Cortona Camucia Calcio",
+   "ospite": "Pontassieve",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "11.2_TO.1.C": {
+   "annunciati": [
+    0,
+    0
    ],
    "girone": "Prima Categoria · Girone C",
-   "casa": "Barberino Calcio 1927",
-   "ospite": "Sporting Arno",
+   "casa": "Calcio Albacarraia 1997",
+   "ospite": "San Godenzo",
    "ora": "14:30",
-   "stato": "Partita terminata",
+   "stato": "",
    "titoloAlmanacco": null,
-   "tuttocampo": "0-1",
+   "tuttocampo": null,
    "almanacco": null,
    "verifica": false
   },
-  "11.3_TO.3.B.FI": {
+  "11.5_TO.1.C": {
    "annunciati": [
-    1,
-    3
+    0,
+    0
    ],
-   "girone": "Terza Categoria · Girone B Firenze",
-   "casa": "Lions Fortis Juventus",
-   "ospite": "Rontese",
-   "ora": "15:00",
-   "stato": "Partita in corso (80')",
+   "girone": "Prima Categoria · Girone C",
+   "casa": "Gallianese",
+   "ospite": "Isolotto",
+   "ora": "14:30",
+   "stato": "",
    "titoloAlmanacco": null,
-   "tuttocampo": "1-3",
+   "tuttocampo": null,
    "almanacco": null,
    "verifica": false
   },
-  "11.7_TO.3.B.FI": {
+  "11.7_TO.1.C": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Prima Categoria · Girone C",
+   "casa": "Real Peretola",
+   "ospite": "San Piero a Sieve",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "11.8_TO.1.C": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Prima Categoria · Girone C",
+   "casa": "Sagginale",
+   "ospite": "Daytona Calcio",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "11.3_TO.2.D": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Seconda Categoria · Girone D",
+   "casa": "Molinense",
+   "ospite": "Londa 1974",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "11.1_TO.2.F": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Seconda Categoria · Girone F",
+   "casa": "Atletico Esperia",
+   "ospite": "Scarperia 1920",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "11.4_TO.2.F": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Seconda Categoria · Girone F",
+   "casa": "Reconquista",
+   "ospite": "Vaglia",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "11.8_TO.2.F": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Seconda Categoria · Girone F",
+   "casa": "Virtus Comeana",
+   "ospite": "Firenzuola",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "12.3_ER.2.M.RA": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Seconda Categoria · Girone M Ravenna",
+   "casa": "Marradese",
+   "ospite": "Baracca Lugo",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "11.5_TO.3.B.FI": {
    "annunciati": [
     0,
     0
    ],
    "girone": "Terza Categoria · Girone B Firenze",
-   "casa": "Polisportiva Sieci",
-   "ospite": "Cavallina Calcio",
-   "ora": "15:00",
-   "stato": "Partita in corso (80')",
+   "casa": "Sales",
+   "ospite": "SV Vicchio",
+   "ora": "14:30",
+   "stato": "",
    "titoloAlmanacco": null,
-   "tuttocampo": "0-0",
+   "tuttocampo": null,
    "almanacco": null,
    "verifica": false
   }
  },
- "gol": [
-  {
-   "id": "11.3_TO.3.B.FI-1-3",
-   "ora": "16:39",
-   "partita": "11.3_TO.3.B.FI",
-   "girone": "Terza Categoria · Girone B Firenze",
-   "casa": "Lions Fortis Juventus",
-   "ospite": "Rontese",
-   "punteggio": "1-3",
-   "totale": 4,
-   "squadra": "Rontese",
-   "idSquadra": 60915,
-   "nostra": true,
-   "fonte": "Tuttocampo",
-   "marcatore": "Brocchi Saul",
-   "minuto": null,
-   "fonteMarcatore": "Tuttocampo",
-   "trovato": "16:39"
-  },
-  {
-   "id": "11.3_TO.3.B.FI-1-2",
-   "ora": "16:29",
-   "partita": "11.3_TO.3.B.FI",
-   "girone": "Terza Categoria · Girone B Firenze",
-   "casa": "Lions Fortis Juventus",
-   "ospite": "Rontese",
-   "punteggio": "1-2",
-   "totale": 3,
-   "squadra": "Rontese",
-   "idSquadra": 60915,
-   "nostra": true,
-   "fonte": "Tuttocampo",
-   "marcatore": "Maretti Tommaso",
-   "minuto": null,
-   "fonteMarcatore": "Tuttocampo",
-   "trovato": "16:29"
-  },
-  {
-   "id": "11.3_TO.3.B.FI-1-1",
-   "ora": "15:57",
-   "partita": "11.3_TO.3.B.FI",
-   "girone": "Terza Categoria · Girone B Firenze",
-   "casa": "Lions Fortis Juventus",
-   "ospite": "Rontese",
-   "punteggio": "1-1",
-   "totale": 2,
-   "squadra": "Lions Fortis Juventus",
-   "idSquadra": 1325836,
-   "nostra": true,
-   "fonte": "Tuttocampo",
-   "marcatore": "Casini Benvenuti Lorenzo",
-   "minuto": null,
-   "fonteMarcatore": "Tuttocampo",
-   "trovato": "15:57"
-  },
-  {
-   "id": "11.3_TO.3.B.FI-0-1",
-   "ora": "15:16",
-   "partita": "11.3_TO.3.B.FI",
-   "girone": "Terza Categoria · Girone B Firenze",
-   "casa": "Lions Fortis Juventus",
-   "ospite": "Rontese",
-   "punteggio": "0-1",
-   "totale": 1,
-   "squadra": "Rontese",
-   "idSquadra": 60915,
-   "nostra": true,
-   "fonte": "Tuttocampo",
-   "marcatore": "Maretti Tommaso",
-   "minuto": null,
-   "fonteMarcatore": "Tuttocampo",
-   "trovato": "15:16"
-  },
-  {
-   "id": "11.1_TO.1.C-0-1",
-   "ora": "14:51",
-   "partita": "11.1_TO.1.C",
-   "girone": "Prima Categoria · Girone C",
-   "casa": "Barberino Calcio 1927",
-   "ospite": "Sporting Arno",
-   "punteggio": "0-1",
-   "totale": 1,
-   "squadra": "Sporting Arno",
-   "idSquadra": 67703,
-   "nostra": false,
-   "fonte": "Tuttocampo",
-   "marcatore": "Poggiolini Davide",
-   "minuto": null,
-   "fonteMarcatore": "Tuttocampo",
-   "trovato": "15:01"
-  }
- ],
+ "gol": [],
  "almanacco": {}
 }
