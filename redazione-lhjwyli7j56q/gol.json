@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29T16:58:52",
+ "aggiornato": "2026-11-29T17:19:12",
  "data": "2026-11-29",
  "partite": {
   "12.2_TO.E.B": {
@@ -512,10 +512,10 @@
    "idSquadra": 75786,
    "nostra": false,
    "fonte": "Tuttocampo",
-   "marcatore": null,
+   "marcatore": "Belli Lorenzo",
    "minuto": null,
-   "fonteMarcatore": null,
-   "trovato": null
+   "fonteMarcatore": "Tuttocampo",
+   "trovato": "17:19"
   },
   {
    "id": "12.2_TO.P.C-1-1",
