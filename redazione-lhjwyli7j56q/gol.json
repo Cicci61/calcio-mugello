@@ -1,19 +1,19 @@
 {
- "aggiornato": "2026-11-29T14:15:26",
+ "aggiornato": "2026-11-29T14:46:00",
  "data": "2026-11-29",
  "partite": {
   "12.2_TO.E.B": {
    "annunciati": [
-    0,
+    1,
     0
    ],
    "girone": "Eccellenza · Girone B",
    "casa": "Asta 1965",
    "ospite": "Audax Rufina",
    "ora": "14:30",
-   "stato": "",
+   "stato": "Partita in corso (14')",
    "titoloAlmanacco": null,
-   "tuttocampo": null,
+   "tuttocampo": "1-0",
    "almanacco": null,
    "verifica": false
   },
@@ -26,9 +26,9 @@
    "casa": "Jolo Calcio",
    "ospite": "Luco",
    "ora": "14:30",
-   "stato": "",
+   "stato": "Partita in corso (14')",
    "titoloAlmanacco": null,
-   "tuttocampo": null,
+   "tuttocampo": "0-0",
    "almanacco": null,
    "verifica": false
   },
@@ -41,9 +41,9 @@
    "casa": "Pontebuggianese",
    "ospite": "Fortis Juventus 1909",
    "ora": "14:30",
-   "stato": "",
+   "stato": "Partita in corso (14')",
    "titoloAlmanacco": null,
-   "tuttocampo": null,
+   "tuttocampo": "0-0",
    "almanacco": null,
    "verifica": false
   },
@@ -71,9 +71,9 @@
    "casa": "Cortona Camucia Calcio",
    "ospite": "Pontassieve",
    "ora": "14:30",
-   "stato": "",
+   "stato": "Partita in corso (14')",
    "titoloAlmanacco": null,
-   "tuttocampo": null,
+   "tuttocampo": "0-0",
    "almanacco": null,
    "verifica": false
   },
@@ -94,16 +94,16 @@
   },
   "11.5_TO.1.C": {
    "annunciati": [
-    0,
+    1,
     0
    ],
    "girone": "Prima Categoria · Girone C",
    "casa": "Gallianese",
    "ospite": "Isolotto",
    "ora": "14:30",
-   "stato": "",
+   "stato": "Partita in corso (14')",
    "titoloAlmanacco": null,
-   "tuttocampo": null,
+   "tuttocampo": "1-0",
    "almanacco": null,
    "verifica": false
   },
@@ -146,24 +146,24 @@
    "casa": "Molinense",
    "ospite": "Londa 1974",
    "ora": "14:30",
-   "stato": "",
+   "stato": "Partita in corso (16')",
    "titoloAlmanacco": null,
-   "tuttocampo": null,
+   "tuttocampo": "0-0",
    "almanacco": null,
    "verifica": false
   },
   "11.1_TO.2.F": {
    "annunciati": [
-    0,
-    0
+    1,
+    1
    ],
    "girone": "Seconda Categoria · Girone F",
    "casa": "Atletico Esperia",
    "ospite": "Scarperia 1920",
    "ora": "14:30",
-   "stato": "",
+   "stato": "Partita in corso (16')",
    "titoloAlmanacco": null,
-   "tuttocampo": null,
+   "tuttocampo": "1-1",
    "almanacco": null,
    "verifica": false
   },
@@ -206,9 +206,9 @@
    "casa": "Marradese",
    "ospite": "Baracca Lugo",
    "ora": "14:30",
-   "stato": "",
+   "stato": "Partita in corso (16')",
    "titoloAlmanacco": null,
-   "tuttocampo": null,
+   "tuttocampo": "0-0",
    "almanacco": null,
    "verifica": false
   },
@@ -228,6 +228,79 @@
    "verifica": false
   }
  },
- "gol": [],
+ "gol": [
+  {
+   "id": "11.1_TO.2.F-1-1",
+   "ora": "14:46",
+   "partita": "11.1_TO.2.F",
+   "girone": "Seconda Categoria · Girone F",
+   "casa": "Atletico Esperia",
+   "ospite": "Scarperia 1920",
+   "punteggio": "1-1",
+   "totale": 2,
+   "squadra": "Scarperia 1920",
+   "idSquadra": 48480,
+   "nostra": true,
+   "fonte": "Tuttocampo",
+   "marcatore": "Tagliaferri Matteo",
+   "minuto": null,
+   "fonteMarcatore": "Tuttocampo",
+   "trovato": "14:46"
+  },
+  {
+   "id": "11.1_TO.2.F-1-0",
+   "ora": "14:46",
+   "partita": "11.1_TO.2.F",
+   "girone": "Seconda Categoria · Girone F",
+   "casa": "Atletico Esperia",
+   "ospite": "Scarperia 1920",
+   "punteggio": "1-0",
+   "totale": 1,
+   "squadra": "Atletico Esperia",
+   "idSquadra": 1079699,
+   "nostra": false,
+   "fonte": "Tuttocampo",
+   "marcatore": null,
+   "minuto": null,
+   "fonteMarcatore": null,
+   "trovato": null
+  },
+  {
+   "id": "11.5_TO.1.C-1-0",
+   "ora": "14:46",
+   "partita": "11.5_TO.1.C",
+   "girone": "Prima Categoria · Girone C",
+   "casa": "Gallianese",
+   "ospite": "Isolotto",
+   "punteggio": "1-0",
+   "totale": 1,
+   "squadra": "Gallianese",
+   "idSquadra": 20520,
+   "nostra": true,
+   "fonte": "Tuttocampo",
+   "marcatore": null,
+   "minuto": null,
+   "fonteMarcatore": null,
+   "trovato": null
+  },
+  {
+   "id": "12.2_TO.E.B-1-0",
+   "ora": "14:46",
+   "partita": "12.2_TO.E.B",
+   "girone": "Eccellenza · Girone B",
+   "casa": "Asta 1965",
+   "ospite": "Audax Rufina",
+   "punteggio": "1-0",
+   "totale": 1,
+   "squadra": "Asta 1965",
+   "idSquadra": 53470,
+   "nostra": false,
+   "fonte": "Tuttocampo",
+   "marcatore": "Mignani Carlo",
+   "minuto": null,
+   "fonteMarcatore": "Tuttocampo",
+   "trovato": "14:46"
+  }
+ ],
  "almanacco": {}
 }
