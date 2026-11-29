@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29T16:38:30",
+ "aggiornato": "2026-11-29T16:48:40",
  "data": "2026-11-29",
  "partite": {
   "12.2_TO.E.B": {
@@ -296,10 +296,10 @@
    "idSquadra": 31380,
    "nostra": false,
    "fonte": "Tuttocampo",
-   "marcatore": null,
+   "marcatore": "Nannoni Matteo",
    "minuto": null,
-   "fonteMarcatore": null,
-   "trovato": null
+   "fonteMarcatore": "Tuttocampo",
+   "trovato": "16:48"
   },
   {
    "id": "11.3_TO.2.D-2-1",
