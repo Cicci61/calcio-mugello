@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29T16:28:17",
+ "aggiornato": "2026-11-29T16:38:30",
  "data": "2026-11-29",
  "partite": {
   "12.2_TO.E.B": {
@@ -41,7 +41,7 @@
    "casa": "Pontebuggianese",
    "ospite": "Fortis Juventus 1909",
    "ora": "14:30",
-   "stato": "Partita in corso (90+')",
+   "stato": "Partita terminata",
    "titoloAlmanacco": null,
    "tuttocampo": "0-2",
    "almanacco": null,
@@ -86,7 +86,7 @@
    "casa": "Calcio Albacarraia 1997",
    "ospite": "San Godenzo",
    "ora": "14:30",
-   "stato": "Partita in corso (90+')",
+   "stato": "Partita terminata",
    "titoloAlmanacco": null,
    "tuttocampo": "1-0",
    "almanacco": null,
@@ -161,7 +161,7 @@
    "casa": "Atletico Esperia",
    "ospite": "Scarperia 1920",
    "ora": "14:30",
-   "stato": "Partita in corso (90+')",
+   "stato": "Partita terminata",
    "titoloAlmanacco": null,
    "tuttocampo": "2-3",
    "almanacco": null,
@@ -191,7 +191,7 @@
    "casa": "Virtus Comeana",
    "ospite": "Firenzuola",
    "ora": "14:30",
-   "stato": "Partita in corso (90+')",
+   "stato": "Partita terminata",
    "titoloAlmanacco": null,
    "tuttocampo": "1-1",
    "almanacco": null,
@@ -206,7 +206,7 @@
    "casa": "Marradese",
    "ospite": "Baracca Lugo",
    "ora": "14:30",
-   "stato": "Partita in corso (90+')",
+   "stato": "Partita terminata",
    "titoloAlmanacco": null,
    "tuttocampo": "0-3",
    "almanacco": null,
@@ -221,7 +221,7 @@
    "casa": "Sales",
    "ospite": "SV Vicchio",
    "ora": "14:30",
-   "stato": "Partita in corso (90+')",
+   "stato": "Partita terminata",
    "titoloAlmanacco": null,
    "tuttocampo": "0-1",
    "almanacco": null,
@@ -602,10 +602,10 @@
    "idSquadra": 64391,
    "nostra": false,
    "fonte": "Tuttocampo",
-   "marcatore": null,
+   "marcatore": "Gasparini Alessio",
    "minuto": null,
-   "fonteMarcatore": null,
-   "trovato": null
+   "fonteMarcatore": "Tuttocampo",
+   "trovato": "16:38"
   },
   {
    "id": "11.5_TO.1.C-2-2",
@@ -656,10 +656,10 @@
    "idSquadra": 935655,
    "nostra": false,
    "fonte": "Tuttocampo",
-   "marcatore": null,
+   "marcatore": "Alomar Kimey",
    "minuto": null,
-   "fonteMarcatore": null,
-   "trovato": null
+   "fonteMarcatore": "Tuttocampo",
+   "trovato": "16:38"
   },
   {
    "id": "11.4_TO.2.F-2-1",
