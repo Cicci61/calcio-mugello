@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-02T15:11:48",
+ "aggiornato": "2026-12-02T16:13:10",
  "data": "2026-12-02",
  "partite": {
   "10.6_TO.2.D": {
@@ -11,7 +11,7 @@
    "casa": "Londa 1974",
    "ospite": "Rignano Calcio",
    "ora": "14:30",
-   "stato": "Partita in corso (40')",
+   "stato": "Partita in corso (84')",
    "titoloAlmanacco": null,
    "tuttocampo": "0-1",
    "almanacco": null,
@@ -32,10 +32,10 @@
    "idSquadra": 67695,
    "nostra": false,
    "fonte": "Tuttocampo",
-   "marcatore": null,
+   "marcatore": "Ramaj Andrea",
    "minuto": null,
-   "fonteMarcatore": null,
-   "trovato": null
+   "fonteMarcatore": "Tuttocampo",
+   "trovato": "16:13"
   }
  ],
  "almanacco": {}
