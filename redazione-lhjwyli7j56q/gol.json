@@ -1,23 +1,42 @@
 {
- "aggiornato": "2026-12-02T14:15:35",
+ "aggiornato": "2026-12-02T15:11:48",
  "data": "2026-12-02",
  "partite": {
   "10.6_TO.2.D": {
    "annunciati": [
     0,
-    0
+    1
    ],
    "girone": "Seconda Categoria · Girone D",
    "casa": "Londa 1974",
    "ospite": "Rignano Calcio",
    "ora": "14:30",
-   "stato": "",
+   "stato": "Partita in corso (40')",
    "titoloAlmanacco": null,
-   "tuttocampo": null,
+   "tuttocampo": "0-1",
    "almanacco": null,
    "verifica": false
   }
  },
- "gol": [],
+ "gol": [
+  {
+   "id": "10.6_TO.2.D-0-1",
+   "ora": "15:11",
+   "partita": "10.6_TO.2.D",
+   "girone": "Seconda Categoria · Girone D",
+   "casa": "Londa 1974",
+   "ospite": "Rignano Calcio",
+   "punteggio": "0-1",
+   "totale": 1,
+   "squadra": "Rignano Calcio",
+   "idSquadra": 67695,
+   "nostra": false,
+   "fonte": "Tuttocampo",
+   "marcatore": null,
+   "minuto": null,
+   "fonteMarcatore": null,
+   "trovato": null
+  }
+ ],
  "almanacco": {}
 }
