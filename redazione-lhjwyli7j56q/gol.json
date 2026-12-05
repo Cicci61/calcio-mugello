@@ -1,42 +1,38 @@
 {
- "aggiornato": "2026-12-02T16:13:10",
- "data": "2026-12-02",
+ "aggiornato": "2026-12-05T14:15:28",
+ "data": "2026-12-05",
  "partite": {
-  "10.6_TO.2.D": {
+  "12.3_TO.3.B.FI": {
    "annunciati": [
     0,
-    1
+    0
    ],
-   "girone": "Seconda Categoria · Girone D",
-   "casa": "Londa 1974",
-   "ospite": "Rignano Calcio",
+   "girone": "Terza Categoria · Girone B Firenze",
+   "casa": "Lions Fortis Juventus",
+   "ospite": "Santa Brigida",
    "ora": "14:30",
-   "stato": "Partita in corso (84')",
+   "stato": "",
    "titoloAlmanacco": null,
-   "tuttocampo": "0-1",
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "12.5_TO.3.B.FI": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Terza Categoria · Girone B Firenze",
+   "casa": "Rontese",
+   "ospite": "Sales",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
    "almanacco": null,
    "verifica": false
   }
  },
- "gol": [
-  {
-   "id": "10.6_TO.2.D-0-1",
-   "ora": "15:11",
-   "partita": "10.6_TO.2.D",
-   "girone": "Seconda Categoria · Girone D",
-   "casa": "Londa 1974",
-   "ospite": "Rignano Calcio",
-   "punteggio": "0-1",
-   "totale": 1,
-   "squadra": "Rignano Calcio",
-   "idSquadra": 67695,
-   "nostra": false,
-   "fonte": "Tuttocampo",
-   "marcatore": "Ramaj Andrea",
-   "minuto": null,
-   "fonteMarcatore": "Tuttocampo",
-   "trovato": "16:13"
-  }
- ],
+ "gol": [],
  "almanacco": {}
 }
