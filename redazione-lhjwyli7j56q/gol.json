@@ -1,19 +1,19 @@
 {
- "aggiornato": "2026-12-05T14:15:28",
+ "aggiornato": "2026-12-05T15:06:29",
  "data": "2026-12-05",
  "partite": {
   "12.3_TO.3.B.FI": {
    "annunciati": [
     0,
-    0
+    1
    ],
    "girone": "Terza Categoria · Girone B Firenze",
    "casa": "Lions Fortis Juventus",
    "ospite": "Santa Brigida",
    "ora": "14:30",
-   "stato": "",
+   "stato": "Partita in corso (36')",
    "titoloAlmanacco": null,
-   "tuttocampo": null,
+   "tuttocampo": "0-1",
    "almanacco": null,
    "verifica": false
   },
@@ -26,13 +26,32 @@
    "casa": "Rontese",
    "ospite": "Sales",
    "ora": "14:30",
-   "stato": "",
+   "stato": "Partita in corso (36')",
    "titoloAlmanacco": null,
-   "tuttocampo": null,
+   "tuttocampo": "0-0",
    "almanacco": null,
    "verifica": false
   }
  },
- "gol": [],
+ "gol": [
+  {
+   "id": "12.3_TO.3.B.FI-0-1",
+   "ora": "15:06",
+   "partita": "12.3_TO.3.B.FI",
+   "girone": "Terza Categoria · Girone B Firenze",
+   "casa": "Lions Fortis Juventus",
+   "ospite": "Santa Brigida",
+   "punteggio": "0-1",
+   "totale": 1,
+   "squadra": "Santa Brigida",
+   "idSquadra": 1007107,
+   "nostra": false,
+   "fonte": "Tuttocampo",
+   "marcatore": null,
+   "minuto": null,
+   "fonteMarcatore": null,
+   "trovato": null
+  }
+ ],
  "almanacco": {}
 }
