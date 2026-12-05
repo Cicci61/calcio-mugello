@@ -1,19 +1,19 @@
 {
- "aggiornato": "2026-12-05T16:07:45",
+ "aggiornato": "2026-12-05T16:58:44",
  "data": "2026-12-05",
  "partite": {
   "12.3_TO.3.B.FI": {
    "annunciati": [
-    2,
+    3,
     1
    ],
    "girone": "Terza Categoria · Girone B Firenze",
    "casa": "Lions Fortis Juventus",
    "ospite": "Santa Brigida",
    "ora": "14:30",
-   "stato": "Partita in corso (78')",
+   "stato": "Partita terminata",
    "titoloAlmanacco": null,
-   "tuttocampo": "2-1",
+   "tuttocampo": "3-1",
    "almanacco": null,
    "verifica": false
   },
@@ -26,7 +26,7 @@
    "casa": "Rontese",
    "ospite": "Sales",
    "ora": "14:30",
-   "stato": "Partita in corso (78')",
+   "stato": "Partita terminata",
    "titoloAlmanacco": null,
    "tuttocampo": "0-0",
    "almanacco": null,
@@ -34,6 +34,24 @@
   }
  },
  "gol": [
+  {
+   "id": "12.3_TO.3.B.FI-3-1",
+   "ora": "16:58",
+   "partita": "12.3_TO.3.B.FI",
+   "girone": "Terza Categoria · Girone B Firenze",
+   "casa": "Lions Fortis Juventus",
+   "ospite": "Santa Brigida",
+   "punteggio": "3-1",
+   "totale": 4,
+   "squadra": "Lions Fortis Juventus",
+   "idSquadra": 1325836,
+   "nostra": true,
+   "fonte": "Tuttocampo",
+   "marcatore": null,
+   "minuto": null,
+   "fonteMarcatore": null,
+   "trovato": null
+  },
   {
    "id": "12.3_TO.3.B.FI-2-1",
    "ora": "15:37",
@@ -47,10 +65,10 @@
    "idSquadra": 1325836,
    "nostra": true,
    "fonte": "Tuttocampo",
-   "marcatore": null,
+   "marcatore": "Messina Lorenzo",
    "minuto": null,
-   "fonteMarcatore": null,
-   "trovato": null
+   "fonteMarcatore": "Tuttocampo",
+   "trovato": "16:58"
   },
   {
    "id": "12.3_TO.3.B.FI-1-1",
