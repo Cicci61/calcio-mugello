@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-05T15:37:08",
+ "aggiornato": "2026-12-05T16:07:45",
  "data": "2026-12-05",
  "partite": {
   "12.3_TO.3.B.FI": {
@@ -11,7 +11,7 @@
    "casa": "Lions Fortis Juventus",
    "ospite": "Santa Brigida",
    "ora": "14:30",
-   "stato": "Partita in corso (48')",
+   "stato": "Partita in corso (78')",
    "titoloAlmanacco": null,
    "tuttocampo": "2-1",
    "almanacco": null,
@@ -26,7 +26,7 @@
    "casa": "Rontese",
    "ospite": "Sales",
    "ora": "14:30",
-   "stato": "Partita in corso (48')",
+   "stato": "Partita in corso (78')",
    "titoloAlmanacco": null,
    "tuttocampo": "0-0",
    "almanacco": null,
@@ -65,10 +65,10 @@
    "idSquadra": 1325836,
    "nostra": true,
    "fonte": "Tuttocampo",
-   "marcatore": null,
+   "marcatore": "Sylla Lassana",
    "minuto": null,
-   "fonteMarcatore": null,
-   "trovato": null
+   "fonteMarcatore": "Tuttocampo",
+   "trovato": "16:07"
   },
   {
    "id": "12.3_TO.3.B.FI-0-1",
@@ -83,10 +83,10 @@
    "idSquadra": 1007107,
    "nostra": false,
    "fonte": "Tuttocampo",
-   "marcatore": null,
+   "marcatore": "Brilli Gabriele",
    "minuto": null,
-   "fonteMarcatore": null,
-   "trovato": null
+   "fonteMarcatore": "Tuttocampo",
+   "trovato": "16:07"
   }
  ],
  "almanacco": {}
