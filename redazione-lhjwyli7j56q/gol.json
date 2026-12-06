@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T16:59:37",
+ "aggiornato": "2026-12-06T17:09:56",
  "data": "2026-12-06",
  "partite": {
   "13.1_TO.E.B": {
@@ -344,10 +344,10 @@
    "idSquadra": 80904,
    "nostra": false,
    "fonte": "Tuttocampo",
-   "marcatore": null,
+   "marcatore": "Messere Leonardo",
    "minuto": null,
-   "fonteMarcatore": null,
-   "trovato": null
+   "fonteMarcatore": "Tuttocampo",
+   "trovato": "17:09"
   },
   {
    "id": "12.7_TO.2.D-0-3",
