@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T17:40:55",
+ "aggiornato": "2026-12-06T21:00:09",
  "data": "2026-12-06",
  "partite": {
   "13.1_TO.E.B": {
@@ -19,16 +19,16 @@
   },
   "13.4_TO.P.A": {
    "annunciati": [
-    0,
+    2,
     0
    ],
    "girone": "Promozione · Girone A",
    "casa": "Fortis Juventus 1909",
    "ospite": "Jolo Calcio",
-   "ora": "14:30",
+   "ora": "18:30",
    "stato": "Partita terminata",
    "titoloAlmanacco": null,
-   "tuttocampo": "0-0",
+   "tuttocampo": "2-0",
    "almanacco": null,
    "verifica": false
   },
@@ -259,6 +259,42 @@
   }
  },
  "gol": [
+  {
+   "id": "13.4_TO.P.A-2-0",
+   "ora": "21:00",
+   "partita": "13.4_TO.P.A",
+   "girone": "Promozione · Girone A",
+   "casa": "Fortis Juventus 1909",
+   "ospite": "Jolo Calcio",
+   "punteggio": "2-0",
+   "totale": 2,
+   "squadra": "Fortis Juventus 1909",
+   "idSquadra": 19300,
+   "nostra": true,
+   "fonte": "Tuttocampo",
+   "marcatore": "Campagna Matteo",
+   "minuto": null,
+   "fonteMarcatore": "Tuttocampo",
+   "trovato": "21:00"
+  },
+  {
+   "id": "13.4_TO.P.A-1-0",
+   "ora": "21:00",
+   "partita": "13.4_TO.P.A",
+   "girone": "Promozione · Girone A",
+   "casa": "Fortis Juventus 1909",
+   "ospite": "Jolo Calcio",
+   "punteggio": "1-0",
+   "totale": 1,
+   "squadra": "Fortis Juventus 1909",
+   "idSquadra": 19300,
+   "nostra": true,
+   "fonte": "Tuttocampo",
+   "marcatore": "Cremonini Guido",
+   "minuto": null,
+   "fonteMarcatore": "Tuttocampo",
+   "trovato": "21:00"
+  },
   {
    "id": "12.3_TO.2.F-4-2",
    "ora": "16:49",
