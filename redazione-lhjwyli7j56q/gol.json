@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T17:09:56",
+ "aggiornato": "2026-12-06T17:20:17",
  "data": "2026-12-06",
  "partite": {
   "13.1_TO.E.B": {
@@ -272,10 +272,10 @@
    "idSquadra": 65937,
    "nostra": true,
    "fonte": "Tuttocampo",
-   "marcatore": null,
+   "marcatore": "Nuti Tommaso",
    "minuto": null,
-   "fonteMarcatore": null,
-   "trovato": null
+   "fonteMarcatore": "Tuttocampo",
+   "trovato": "17:20"
   },
   {
    "id": "12.3_TO.2.F-4-1",
@@ -290,10 +290,10 @@
    "idSquadra": 65937,
    "nostra": true,
    "fonte": "Tuttocampo",
-   "marcatore": null,
+   "marcatore": "Nuti Tommaso",
    "minuto": null,
-   "fonteMarcatore": null,
-   "trovato": null
+   "fonteMarcatore": "Tuttocampo",
+   "trovato": "17:20"
   },
   {
    "id": "12.3_TO.2.F-4-0",
@@ -308,10 +308,10 @@
    "idSquadra": 80904,
    "nostra": false,
    "fonte": "Tuttocampo",
-   "marcatore": null,
+   "marcatore": "Grassi Gabriel",
    "minuto": null,
-   "fonteMarcatore": null,
-   "trovato": null
+   "fonteMarcatore": "Tuttocampo",
+   "trovato": "17:20"
   },
   {
    "id": "12.8_TO.3.B.FI-1-1",
