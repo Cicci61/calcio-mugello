@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T16:49:26",
+ "aggiornato": "2026-12-06T16:59:37",
  "data": "2026-12-06",
  "partite": {
   "13.1_TO.E.B": {
@@ -560,10 +560,10 @@
    "idSquadra": 1036600,
    "nostra": false,
    "fonte": "Tuttocampo",
-   "marcatore": null,
+   "marcatore": "Cortale Vincenzo",
    "minuto": null,
-   "fonteMarcatore": null,
-   "trovato": null
+   "fonteMarcatore": "Tuttocampo",
+   "trovato": "16:59"
   },
   {
    "id": "12.3_TO.1.C-0-2",
