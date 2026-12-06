@@ -1,111 +1,263 @@
 {
- "aggiornato": "2026-12-05T16:58:44",
- "data": "2026-12-05",
+ "aggiornato": "2026-12-06T14:15:43",
+ "data": "2026-12-06",
  "partite": {
-  "12.3_TO.3.B.FI": {
+  "13.1_TO.E.B": {
    "annunciati": [
-    3,
-    1
+    0,
+    0
    ],
-   "girone": "Terza Categoria · Girone B Firenze",
-   "casa": "Lions Fortis Juventus",
-   "ospite": "Santa Brigida",
+   "girone": "Eccellenza · Girone B",
+   "casa": "Audax Rufina",
+   "ospite": "Valentino Mazzola Siena",
    "ora": "14:30",
-   "stato": "Partita terminata",
+   "stato": "",
    "titoloAlmanacco": null,
-   "tuttocampo": "3-1",
+   "tuttocampo": null,
    "almanacco": null,
    "verifica": false
   },
-  "12.5_TO.3.B.FI": {
+  "13.4_TO.P.A": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Promozione · Girone A",
+   "casa": "Fortis Juventus 1909",
+   "ospite": "Jolo Calcio",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "13.5_TO.P.A": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Promozione · Girone A",
+   "casa": "Luco",
+   "ospite": "Carrarese Giovani",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "13.3_TO.P.C": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Promozione · Girone C",
+   "casa": "Audace Galluzzo",
+   "ospite": "AG Dicomano",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "13.7_TO.P.C": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Promozione · Girone C",
+   "casa": "Pontassieve",
+   "ospite": "Montagnano 1966",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "12.1_TO.1.C": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Prima Categoria · Girone C",
+   "casa": "Barberino Calcio 1927",
+   "ospite": "Novoli",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "12.3_TO.1.C": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Prima Categoria · Girone C",
+   "casa": "Daytona Calcio",
+   "ospite": "Gallianese",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "12.4_TO.1.C": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Prima Categoria · Girone C",
+   "casa": "Gambassi",
+   "ospite": "Sagginale",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "12.7_TO.1.C": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Prima Categoria · Girone C",
+   "casa": "San Piero a Sieve",
+   "ospite": "San Godenzo",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "12.7_TO.2.D": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Seconda Categoria · Girone D",
+   "casa": "Londa 1974",
+   "ospite": "San Clemente",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "12.3_TO.2.F": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Seconda Categoria · Girone F",
+   "casa": "Laurenziana",
+   "ospite": "Firenzuola",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "12.4_TO.2.F": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Seconda Categoria · Girone F",
+   "casa": "Mezzana",
+   "ospite": "Reconquista",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "12.8_TO.2.F": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Seconda Categoria · Girone F",
+   "casa": "Scarperia 1920",
+   "ospite": "Sesto Calcio 2010",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "12.6_TO.2.F": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Seconda Categoria · Girone F",
+   "casa": "Vaglia",
+   "ospite": "San Lorenzo Campi Giovani",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "13.3_ER.2.M.RA": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Seconda Categoria · Girone M Ravenna",
+   "casa": "Brisighella Val Lamone",
+   "ospite": "Marradese",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "12.6_TO.3.B.FI": {
    "annunciati": [
     0,
     0
    ],
    "girone": "Terza Categoria · Girone B Firenze",
-   "casa": "Rontese",
-   "ospite": "Sales",
+   "casa": "San Salvi Sancat",
+   "ospite": "Cavallina Calcio",
    "ora": "14:30",
-   "stato": "Partita terminata",
+   "stato": "",
    "titoloAlmanacco": null,
-   "tuttocampo": "0-0",
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "12.8_TO.3.B.FI": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Terza Categoria · Girone B Firenze",
+   "casa": "SV Vicchio",
+   "ospite": "Polisportiva Sieci",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
    "almanacco": null,
    "verifica": false
   }
  },
- "gol": [
-  {
-   "id": "12.3_TO.3.B.FI-3-1",
-   "ora": "16:58",
-   "partita": "12.3_TO.3.B.FI",
-   "girone": "Terza Categoria · Girone B Firenze",
-   "casa": "Lions Fortis Juventus",
-   "ospite": "Santa Brigida",
-   "punteggio": "3-1",
-   "totale": 4,
-   "squadra": "Lions Fortis Juventus",
-   "idSquadra": 1325836,
-   "nostra": true,
-   "fonte": "Tuttocampo",
-   "marcatore": null,
-   "minuto": null,
-   "fonteMarcatore": null,
-   "trovato": null
-  },
-  {
-   "id": "12.3_TO.3.B.FI-2-1",
-   "ora": "15:37",
-   "partita": "12.3_TO.3.B.FI",
-   "girone": "Terza Categoria · Girone B Firenze",
-   "casa": "Lions Fortis Juventus",
-   "ospite": "Santa Brigida",
-   "punteggio": "2-1",
-   "totale": 3,
-   "squadra": "Lions Fortis Juventus",
-   "idSquadra": 1325836,
-   "nostra": true,
-   "fonte": "Tuttocampo",
-   "marcatore": "Messina Lorenzo",
-   "minuto": null,
-   "fonteMarcatore": "Tuttocampo",
-   "trovato": "16:58"
-  },
-  {
-   "id": "12.3_TO.3.B.FI-1-1",
-   "ora": "15:37",
-   "partita": "12.3_TO.3.B.FI",
-   "girone": "Terza Categoria · Girone B Firenze",
-   "casa": "Lions Fortis Juventus",
-   "ospite": "Santa Brigida",
-   "punteggio": "1-1",
-   "totale": 2,
-   "squadra": "Lions Fortis Juventus",
-   "idSquadra": 1325836,
-   "nostra": true,
-   "fonte": "Tuttocampo",
-   "marcatore": "Sylla Lassana",
-   "minuto": null,
-   "fonteMarcatore": "Tuttocampo",
-   "trovato": "16:07"
-  },
-  {
-   "id": "12.3_TO.3.B.FI-0-1",
-   "ora": "15:06",
-   "partita": "12.3_TO.3.B.FI",
-   "girone": "Terza Categoria · Girone B Firenze",
-   "casa": "Lions Fortis Juventus",
-   "ospite": "Santa Brigida",
-   "punteggio": "0-1",
-   "totale": 1,
-   "squadra": "Santa Brigida",
-   "idSquadra": 1007107,
-   "nostra": false,
-   "fonte": "Tuttocampo",
-   "marcatore": "Brilli Gabriele",
-   "minuto": null,
-   "fonteMarcatore": "Tuttocampo",
-   "trovato": "16:07"
-  }
- ],
+ "gol": [],
  "almanacco": {}
 }
