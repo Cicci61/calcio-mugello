@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T16:39:04",
+ "aggiornato": "2026-12-06T16:49:26",
  "data": "2026-12-06",
  "partite": {
   "13.1_TO.E.B": {
@@ -155,7 +155,7 @@
   "12.3_TO.2.F": {
    "annunciati": [
     4,
-    0
+    2
    ],
    "girone": "Seconda Categoria · Girone F",
    "casa": "Laurenziana",
@@ -163,7 +163,7 @@
    "ora": "14:30",
    "stato": "Partita terminata",
    "titoloAlmanacco": null,
-   "tuttocampo": "4-0",
+   "tuttocampo": "4-2",
    "almanacco": null,
    "verifica": false
   },
@@ -259,6 +259,42 @@
   }
  },
  "gol": [
+  {
+   "id": "12.3_TO.2.F-4-2",
+   "ora": "16:49",
+   "partita": "12.3_TO.2.F",
+   "girone": "Seconda Categoria · Girone F",
+   "casa": "Laurenziana",
+   "ospite": "Firenzuola",
+   "punteggio": "4-2",
+   "totale": 6,
+   "squadra": "Firenzuola",
+   "idSquadra": 65937,
+   "nostra": true,
+   "fonte": "Tuttocampo",
+   "marcatore": null,
+   "minuto": null,
+   "fonteMarcatore": null,
+   "trovato": null
+  },
+  {
+   "id": "12.3_TO.2.F-4-1",
+   "ora": "16:49",
+   "partita": "12.3_TO.2.F",
+   "girone": "Seconda Categoria · Girone F",
+   "casa": "Laurenziana",
+   "ospite": "Firenzuola",
+   "punteggio": "4-1",
+   "totale": 5,
+   "squadra": "Firenzuola",
+   "idSquadra": 65937,
+   "nostra": true,
+   "fonte": "Tuttocampo",
+   "marcatore": null,
+   "minuto": null,
+   "fonteMarcatore": null,
+   "trovato": null
+  },
   {
    "id": "12.3_TO.2.F-4-0",
    "ora": "16:39",
