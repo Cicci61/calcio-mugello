@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T17:20:17",
+ "aggiornato": "2026-12-06T17:40:55",
  "data": "2026-12-06",
  "partite": {
   "13.1_TO.E.B": {
@@ -542,10 +542,10 @@
    "idSquadra": 1034703,
    "nostra": false,
    "fonte": "Tuttocampo",
-   "marcatore": null,
+   "marcatore": "Vitale Gabriele",
    "minuto": null,
-   "fonteMarcatore": null,
-   "trovato": null
+   "fonteMarcatore": "Tuttocampo",
+   "trovato": "17:40"
   },
   {
    "id": "12.8_TO.3.B.FI-0-1",
