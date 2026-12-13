@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T14:46:21",
+ "aggiornato": "2026-12-13T14:56:28",
  "data": "2026-12-13",
  "partite": {
   "14.7_TO.E.B": {
@@ -11,7 +11,7 @@
    "casa": "Signa 1914",
    "ospite": "Audax Rufina",
    "ora": "14:30",
-   "stato": "Partita in corso (16')",
+   "stato": "Partita in corso (26')",
    "titoloAlmanacco": null,
    "tuttocampo": "0-0",
    "almanacco": null,
@@ -56,9 +56,9 @@
    "casa": "AG Dicomano",
    "ospite": "Pontassieve",
    "ora": "14:30",
-   "stato": "",
+   "stato": "Partita in corso (26')",
    "titoloAlmanacco": null,
-   "tuttocampo": null,
+   "tuttocampo": "0-0",
    "almanacco": null,
    "verifica": false
   },
@@ -79,16 +79,16 @@
   },
   "13.2_TO.1.C": {
    "annunciati": [
-    0,
-    0
+    1,
+    1
    ],
    "girone": "Prima Categoria · Girone C",
    "casa": "Chianti Nord",
    "ospite": "Barberino Calcio 1927",
    "ora": "14:30",
-   "stato": "Partita in corso (16')",
+   "stato": "Partita in corso (26')",
    "titoloAlmanacco": null,
-   "tuttocampo": "0-0",
+   "tuttocampo": "1-1",
    "almanacco": null,
    "verifica": false
   },
@@ -116,7 +116,7 @@
    "casa": "Sagginale",
    "ospite": "Sporting Arno",
    "ora": "14:30",
-   "stato": "Partita in corso (16')",
+   "stato": "Partita in corso (26')",
    "titoloAlmanacco": null,
    "tuttocampo": "0-1",
    "almanacco": null,
@@ -131,9 +131,9 @@
    "casa": "San Godenzo",
    "ospite": "Isolotto",
    "ora": "14:30",
-   "stato": "",
+   "stato": "Partita in corso (26')",
    "titoloAlmanacco": null,
-   "tuttocampo": null,
+   "tuttocampo": "0-0",
    "almanacco": null,
    "verifica": false
   },
@@ -146,9 +146,9 @@
    "casa": "Virtus Lilliano",
    "ospite": "Londa 1974",
    "ora": "14:30",
-   "stato": "",
+   "stato": "Partita in corso (26')",
    "titoloAlmanacco": null,
-   "tuttocampo": null,
+   "tuttocampo": "0-0",
    "almanacco": null,
    "verifica": false
   },
@@ -176,7 +176,7 @@
    "casa": "Paperino San Giorgio",
    "ospite": "Vaglia",
    "ora": "14:30",
-   "stato": "Partita in corso (16')",
+   "stato": "Partita in corso (26')",
    "titoloAlmanacco": null,
    "tuttocampo": "1-0",
    "almanacco": null,
@@ -185,15 +185,15 @@
   "13.4_TO.2.F": {
    "annunciati": [
     0,
-    0
+    2
    ],
    "girone": "Seconda Categoria · Girone F",
    "casa": "Reconquista",
    "ospite": "Scarperia 1920",
    "ora": "14:30",
-   "stato": "",
+   "stato": "Partita in corso (26')",
    "titoloAlmanacco": null,
-   "tuttocampo": null,
+   "tuttocampo": "0-2",
    "almanacco": null,
    "verifica": false
   },
@@ -229,21 +229,111 @@
   },
   "13.4_TO.3.B.FI": {
    "annunciati": [
-    1,
+    2,
     1
    ],
    "girone": "Terza Categoria · Girone B Firenze",
    "casa": "Quinto",
    "ospite": "Rontese",
    "ora": "14:30",
-   "stato": "Partita in corso (16')",
+   "stato": "Partita in corso (26')",
    "titoloAlmanacco": null,
-   "tuttocampo": "1-1",
+   "tuttocampo": "2-1",
    "almanacco": null,
    "verifica": false
   }
  },
  "gol": [
+  {
+   "id": "13.4_TO.3.B.FI-2-1",
+   "ora": "14:56",
+   "partita": "13.4_TO.3.B.FI",
+   "girone": "Terza Categoria · Girone B Firenze",
+   "casa": "Quinto",
+   "ospite": "Rontese",
+   "punteggio": "2-1",
+   "totale": 3,
+   "squadra": "Quinto",
+   "idSquadra": 1200872,
+   "nostra": false,
+   "fonte": "Tuttocampo",
+   "marcatore": null,
+   "minuto": null,
+   "fonteMarcatore": null,
+   "trovato": null
+  },
+  {
+   "id": "13.4_TO.2.F-0-2",
+   "ora": "14:56",
+   "partita": "13.4_TO.2.F",
+   "girone": "Seconda Categoria · Girone F",
+   "casa": "Reconquista",
+   "ospite": "Scarperia 1920",
+   "punteggio": "0-2",
+   "totale": 2,
+   "squadra": "Scarperia 1920",
+   "idSquadra": 48480,
+   "nostra": true,
+   "fonte": "Tuttocampo",
+   "marcatore": "Bartolacci Nicolò",
+   "minuto": null,
+   "fonteMarcatore": "Tuttocampo",
+   "trovato": "14:56"
+  },
+  {
+   "id": "13.4_TO.2.F-0-1",
+   "ora": "14:56",
+   "partita": "13.4_TO.2.F",
+   "girone": "Seconda Categoria · Girone F",
+   "casa": "Reconquista",
+   "ospite": "Scarperia 1920",
+   "punteggio": "0-1",
+   "totale": 1,
+   "squadra": "Scarperia 1920",
+   "idSquadra": 48480,
+   "nostra": true,
+   "fonte": "Tuttocampo",
+   "marcatore": "Tagliaferri Matteo",
+   "minuto": null,
+   "fonteMarcatore": "Tuttocampo",
+   "trovato": "14:56"
+  },
+  {
+   "id": "13.2_TO.1.C-1-1",
+   "ora": "14:56",
+   "partita": "13.2_TO.1.C",
+   "girone": "Prima Categoria · Girone C",
+   "casa": "Chianti Nord",
+   "ospite": "Barberino Calcio 1927",
+   "punteggio": "1-1",
+   "totale": 2,
+   "squadra": "Barberino Calcio 1927",
+   "idSquadra": 935709,
+   "nostra": true,
+   "fonte": "Tuttocampo",
+   "marcatore": "Silvestri Niccolò",
+   "minuto": null,
+   "fonteMarcatore": "Tuttocampo",
+   "trovato": "14:56"
+  },
+  {
+   "id": "13.2_TO.1.C-1-0",
+   "ora": "14:56",
+   "partita": "13.2_TO.1.C",
+   "girone": "Prima Categoria · Girone C",
+   "casa": "Chianti Nord",
+   "ospite": "Barberino Calcio 1927",
+   "punteggio": "1-0",
+   "totale": 1,
+   "squadra": "Chianti Nord",
+   "idSquadra": 750291,
+   "nostra": false,
+   "fonte": "Tuttocampo",
+   "marcatore": "Lumachi Giulio",
+   "minuto": null,
+   "fonteMarcatore": "Tuttocampo",
+   "trovato": "14:56"
+  },
   {
    "id": "13.4_TO.3.B.FI-1-1",
    "ora": "14:46",
@@ -257,10 +347,10 @@
    "idSquadra": 60915,
    "nostra": true,
    "fonte": "Tuttocampo",
-   "marcatore": null,
+   "marcatore": "Marucelli Lorenzo",
    "minuto": null,
-   "fonteMarcatore": null,
-   "trovato": null
+   "fonteMarcatore": "Tuttocampo",
+   "trovato": "14:56"
   },
   {
    "id": "13.4_TO.3.B.FI-1-0",
