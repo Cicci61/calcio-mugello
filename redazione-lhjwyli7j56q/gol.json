@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T16:38:48",
+ "aggiornato": "2026-12-13T16:48:57",
  "data": "2026-12-13",
  "partite": {
   "14.7_TO.E.B": {
@@ -165,7 +165,7 @@
    "titoloAlmanacco": null,
    "tuttocampo": "1-1",
    "almanacco": null,
-   "verifica": false
+   "verifica": true
   },
   "13.3_TO.2.F": {
    "annunciati": [
@@ -257,10 +257,10 @@
    "idSquadra": 19300,
    "nostra": true,
    "fonte": "Tuttocampo",
-   "marcatore": null,
+   "marcatore": "Gori Mattia",
    "minuto": null,
-   "fonteMarcatore": null,
-   "trovato": null
+   "fonteMarcatore": "Tuttocampo",
+   "trovato": "16:48"
   },
   {
    "id": "14.3_TO.P.A-2-0",
@@ -275,10 +275,10 @@
    "idSquadra": 1138349,
    "nostra": false,
    "fonte": "Tuttocampo",
-   "marcatore": null,
+   "marcatore": "Capo Carlo",
    "minuto": null,
-   "fonteMarcatore": null,
-   "trovato": null
+   "fonteMarcatore": "Tuttocampo",
+   "trovato": "16:48"
   },
   {
    "id": "13.4_TO.3.B.FI-2-5",
@@ -365,10 +365,10 @@
    "idSquadra": 21390,
    "nostra": false,
    "fonte": "Tuttocampo",
-   "marcatore": null,
+   "marcatore": "Spanu Tommaso",
    "minuto": null,
-   "fonteMarcatore": null,
-   "trovato": null
+   "fonteMarcatore": "Tuttocampo",
+   "trovato": "16:48"
   },
   {
    "id": "14.7_TO.E.B-1-1",
@@ -671,10 +671,10 @@
    "idSquadra": 1138349,
    "nostra": false,
    "fonte": "Tuttocampo",
-   "marcatore": null,
+   "marcatore": "Monaco Antonio",
    "minuto": null,
-   "fonteMarcatore": null,
-   "trovato": null
+   "fonteMarcatore": "Tuttocampo",
+   "trovato": "16:48"
   },
   {
    "id": "14.7_TO.E.B-0-1",
@@ -743,10 +743,10 @@
    "idSquadra": 21390,
    "nostra": false,
    "fonte": "Tuttocampo",
-   "marcatore": null,
+   "marcatore": "Spanu Tommaso",
    "minuto": null,
-   "fonteMarcatore": null,
-   "trovato": null
+   "fonteMarcatore": "Tuttocampo",
+   "trovato": "16:48"
   },
   {
    "id": "13.4_TO.3.B.FI-2-2",
