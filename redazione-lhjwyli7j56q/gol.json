@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T14:15:16",
+ "aggiornato": "2026-12-13T14:46:21",
  "data": "2026-12-13",
  "partite": {
   "14.7_TO.E.B": {
@@ -11,9 +11,9 @@
    "casa": "Signa 1914",
    "ospite": "Audax Rufina",
    "ora": "14:30",
-   "stato": "",
+   "stato": "Partita in corso (16')",
    "titoloAlmanacco": null,
-   "tuttocampo": null,
+   "tuttocampo": "0-0",
    "almanacco": null,
    "verifica": false
   },
@@ -86,9 +86,9 @@
    "casa": "Chianti Nord",
    "ospite": "Barberino Calcio 1927",
    "ora": "14:30",
-   "stato": "",
+   "stato": "Partita in corso (16')",
    "titoloAlmanacco": null,
-   "tuttocampo": null,
+   "tuttocampo": "0-0",
    "almanacco": null,
    "verifica": false
   },
@@ -110,15 +110,15 @@
   "13.8_TO.1.C": {
    "annunciati": [
     0,
-    0
+    1
    ],
    "girone": "Prima Categoria · Girone C",
    "casa": "Sagginale",
    "ospite": "Sporting Arno",
    "ora": "14:30",
-   "stato": "",
+   "stato": "Partita in corso (16')",
    "titoloAlmanacco": null,
-   "tuttocampo": null,
+   "tuttocampo": "0-1",
    "almanacco": null,
    "verifica": false
   },
@@ -169,16 +169,16 @@
   },
   "13.3_TO.2.F": {
    "annunciati": [
-    0,
+    1,
     0
    ],
    "girone": "Seconda Categoria · Girone F",
    "casa": "Paperino San Giorgio",
    "ospite": "Vaglia",
    "ora": "14:30",
-   "stato": "",
+   "stato": "Partita in corso (16')",
    "titoloAlmanacco": null,
-   "tuttocampo": null,
+   "tuttocampo": "1-0",
    "almanacco": null,
    "verifica": false
   },
@@ -229,20 +229,93 @@
   },
   "13.4_TO.3.B.FI": {
    "annunciati": [
-    0,
-    0
+    1,
+    1
    ],
    "girone": "Terza Categoria · Girone B Firenze",
    "casa": "Quinto",
    "ospite": "Rontese",
    "ora": "14:30",
-   "stato": "",
+   "stato": "Partita in corso (16')",
    "titoloAlmanacco": null,
-   "tuttocampo": null,
+   "tuttocampo": "1-1",
    "almanacco": null,
    "verifica": false
   }
  },
- "gol": [],
+ "gol": [
+  {
+   "id": "13.4_TO.3.B.FI-1-1",
+   "ora": "14:46",
+   "partita": "13.4_TO.3.B.FI",
+   "girone": "Terza Categoria · Girone B Firenze",
+   "casa": "Quinto",
+   "ospite": "Rontese",
+   "punteggio": "1-1",
+   "totale": 2,
+   "squadra": "Rontese",
+   "idSquadra": 60915,
+   "nostra": true,
+   "fonte": "Tuttocampo",
+   "marcatore": null,
+   "minuto": null,
+   "fonteMarcatore": null,
+   "trovato": null
+  },
+  {
+   "id": "13.4_TO.3.B.FI-1-0",
+   "ora": "14:46",
+   "partita": "13.4_TO.3.B.FI",
+   "girone": "Terza Categoria · Girone B Firenze",
+   "casa": "Quinto",
+   "ospite": "Rontese",
+   "punteggio": "1-0",
+   "totale": 1,
+   "squadra": "Quinto",
+   "idSquadra": 1200872,
+   "nostra": false,
+   "fonte": "Tuttocampo",
+   "marcatore": "Righetti Alessio",
+   "minuto": null,
+   "fonteMarcatore": "Tuttocampo",
+   "trovato": "14:46"
+  },
+  {
+   "id": "13.3_TO.2.F-1-0",
+   "ora": "14:46",
+   "partita": "13.3_TO.2.F",
+   "girone": "Seconda Categoria · Girone F",
+   "casa": "Paperino San Giorgio",
+   "ospite": "Vaglia",
+   "punteggio": "1-0",
+   "totale": 1,
+   "squadra": "Paperino San Giorgio",
+   "idSquadra": 1099734,
+   "nostra": false,
+   "fonte": "Tuttocampo",
+   "marcatore": "Corso Dario",
+   "minuto": null,
+   "fonteMarcatore": "Tuttocampo",
+   "trovato": "14:46"
+  },
+  {
+   "id": "13.8_TO.1.C-0-1",
+   "ora": "14:46",
+   "partita": "13.8_TO.1.C",
+   "girone": "Prima Categoria · Girone C",
+   "casa": "Sagginale",
+   "ospite": "Sporting Arno",
+   "punteggio": "0-1",
+   "totale": 1,
+   "squadra": "Sporting Arno",
+   "idSquadra": 67703,
+   "nostra": false,
+   "fonte": "Tuttocampo",
+   "marcatore": null,
+   "minuto": null,
+   "fonteMarcatore": null,
+   "trovato": null
+  }
+ ],
  "almanacco": {}
 }
