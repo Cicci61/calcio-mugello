@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-13T17:30:07",
+ "aggiornato": "2026-12-13T17:40:16",
  "data": "2026-12-13",
  "partite": {
   "14.7_TO.E.B": {
@@ -509,10 +509,10 @@
    "idSquadra": 64391,
    "nostra": false,
    "fonte": "Tuttocampo",
-   "marcatore": null,
+   "marcatore": "Virgili Niccolo",
    "minuto": null,
-   "fonteMarcatore": null,
-   "trovato": null
+   "fonteMarcatore": "Tuttocampo",
+   "trovato": "17:40"
   },
   {
    "id": "13.3_TO.3.B.FI-2-1",
