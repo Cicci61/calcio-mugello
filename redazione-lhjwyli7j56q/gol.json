@@ -1,7 +1,202 @@
 {
- "aggiornato": "2026-12-12T14:15:12",
- "data": "2026-12-12",
+ "aggiornato": "2026-12-13T14:15:16",
+ "data": "2026-12-13",
  "partite": {
+  "14.7_TO.E.B": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Eccellenza · Girone B",
+   "casa": "Signa 1914",
+   "ospite": "Audax Rufina",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "14.3_TO.P.A": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Promozione · Girone A",
+   "casa": "Carrarese Giovani",
+   "ospite": "Fortis Juventus 1909",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "14.4_TO.P.A": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Promozione · Girone A",
+   "casa": "Forte dei Marmi 2015",
+   "ospite": "Luco",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "14.2_TO.P.C": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Promozione · Girone C",
+   "casa": "AG Dicomano",
+   "ospite": "Pontassieve",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "13.1_TO.1.C": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Prima Categoria · Girone C",
+   "casa": "Calcio Albacarraia 1997",
+   "ospite": "San Piero a Sieve",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "13.2_TO.1.C": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Prima Categoria · Girone C",
+   "casa": "Chianti Nord",
+   "ospite": "Barberino Calcio 1927",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "13.4_TO.1.C": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Prima Categoria · Girone C",
+   "casa": "Gallianese",
+   "ospite": "Ginestra Fiorentina",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "13.8_TO.1.C": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Prima Categoria · Girone C",
+   "casa": "Sagginale",
+   "ospite": "Sporting Arno",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "13.7_TO.1.C": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Prima Categoria · Girone C",
+   "casa": "San Godenzo",
+   "ospite": "Isolotto",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "13.8_TO.2.D": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Seconda Categoria · Girone D",
+   "casa": "Virtus Lilliano",
+   "ospite": "Londa 1974",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "13.1_TO.2.F": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Seconda Categoria · Girone F",
+   "casa": "Firenzuola",
+   "ospite": "Naldi",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "13.3_TO.2.F": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Seconda Categoria · Girone F",
+   "casa": "Paperino San Giorgio",
+   "ospite": "Vaglia",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
+  "13.4_TO.2.F": {
+   "annunciati": [
+    0,
+    0
+   ],
+   "girone": "Seconda Categoria · Girone F",
+   "casa": "Reconquista",
+   "ospite": "Scarperia 1920",
+   "ora": "14:30",
+   "stato": "",
+   "titoloAlmanacco": null,
+   "tuttocampo": null,
+   "almanacco": null,
+   "verifica": false
+  },
   "13.2_TO.3.B.FI": {
    "annunciati": [
     0,
@@ -40,21 +235,6 @@
    "girone": "Terza Categoria · Girone B Firenze",
    "casa": "Quinto",
    "ospite": "Rontese",
-   "ora": "14:30",
-   "stato": "",
-   "titoloAlmanacco": null,
-   "tuttocampo": null,
-   "almanacco": null,
-   "verifica": false
-  },
-  "13.8_TO.3.B.FI": {
-   "annunciati": [
-    0,
-    0
-   ],
-   "girone": "Terza Categoria · Girone B Firenze",
-   "casa": "Tosi",
-   "ospite": "SV Vicchio",
    "ora": "14:30",
    "stato": "",
    "titoloAlmanacco": null,
