@@ -1603,7 +1603,12 @@ loadData();
         '</div><div id="calScheda"></div>';
       // prossimo turno: giorno per giorno, poi per categoria
       const prossime = [];
-      lista.forEach(g => g.partite.forEach(p => { if (p.g === g.prossima) prossime.push([g, p]); }));
+      // la prima partita da giocare di ogni nostra squadra: un recupero non nasconde il turno delle altre (24/12/2026)
+      lista.forEach(g => {
+        const primaDi = {};
+        g.partite.forEach(p => { if (!p.risultato) p.nostre.forEach(n => { primaDi[n] = primaDi[n] || p; }); });
+        g.partite.forEach(p => { if (p.nostre.some(n => primaDi[n] === p)) prossime.push([g, p]); });
+      });
       const perGiorno = {};
       prossime.forEach(([g, p]) => { const q = quando(dataDi(p)); (perGiorno[q.chiave] = perGiorno[q.chiave] || { q, voci: [] }).voci.push([g, p]); });
       html += '<div class="gir-card"><h3 class="cal-titolo" style="margin-top:0">Prossimo turno</h3>' +
