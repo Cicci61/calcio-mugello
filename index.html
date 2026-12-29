@@ -1573,7 +1573,7 @@ loadData();
   };
   // la data vera: "anticipata a sabato 31/10", "giocata dom 11/10" spostano il giorno del calendario
   const dataDi = p => {
-    const m = /(?:giocata|anticipata a|posticipata a|rinviata a|recupero)\s+(?:[a-zà-ù]+\.?\s+)?(\d{1,2})\/(\d{1,2})/i.exec(p.info || "");
+    const m = /(?:^|(?:giocata|anticipata a|posticipata a|rinviata a|recupero)\s+)(?:[a-zà-ù]+\.?\s+)?(\d{1,2})\/(\d{1,2})/i.exec(p.info || "");
     const anno = (/\/(\d{2,4})$/.exec(p.data || "") || [, "26"])[1];
     return m ? m[1] + "/" + m[2] + "/" + anno : p.data;
   };
